@@ -1,0 +1,2 @@
+# Deployment
+### clone the repository
